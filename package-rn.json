@@ -1,0 +1,33 @@
+{
+  "name": "lawyer-office-app",
+  "version": "1.0.0",
+  "description": "تطبيق أندرويد لإدارة مكتب المحاماة",
+  "main": "index.js",
+  "scripts": {
+    "web": "expo start --web",
+    "android": "eas build --platform android --local",
+    "ios": "eas build --platform ios --local",
+    "build": "eas build --platform android",
+    "publish": "eas submit --platform android",
+    "start": "expo start",
+    "eject": "expo eject"
+  },
+  "dependencies": {
+    "expo": "^50.0.0",
+    "expo-document-picker": "^11.0.0",
+    "expo-file-system": "^15.0.0",
+    "expo-sharing": "^12.0.0",
+    "react": "^18.2.0",
+    "react-native": "^0.73.0",
+    "react-native-webview": "^13.6.0",
+    "react-native-gesture-handler": "^2.14.0",
+    "react-native-reanimated": "^3.6.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.73.0",
+    "typescript": "^5.2.0"
+  },
+  "private": true
+}
